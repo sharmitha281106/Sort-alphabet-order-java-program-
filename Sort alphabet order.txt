@@ -1,0 +1,27 @@
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+
+public class StudentSorter {
+    public static void main(String[] args) {
+        // 1. Create a list of student names
+        List<String> students = new ArrayList<>();
+        students.add("Zion");
+        students.add("Alice");
+        students.add("Charlie");
+        students.add("Bob");
+       students.add("Alice");
+
+
+System.out.println("Before sorting: " + students);
+
+
+        // 2. Sort the list alphabetically
+        Collections.sort(students);
+
+
+        // 3. Print the sorted list
+        System.out.println("After sorting: " + students);
+    }
+}
